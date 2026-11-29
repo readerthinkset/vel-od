@@ -3065,7 +3065,28 @@
       "transliteration": "Parabartee padakshyaepa niau, heba sambhab",
       "category": "Success",
       "generated_at": "2026-11-29T02:45:23.838469"
+    },
+    {
+      "english": "Fire! Call the fire brigade.",
+      "odia": "ଅଗ୍ନି! ଅଗ୍ନିଶମ ବାହିନୀକୁ ଡାକନ୍ତୁ।",
+      "transliteration": "Agni! Agnisham bahini ku dakantu.",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T11:41:09.562400"
+    },
+    {
+      "english": "I’m choking, please help immediately.",
+      "odia": "ମୁଁ ଶ୍ୱାସ ନେଇପାରୁନି, ଦୟାକରି ତୁରନ୍ତ ସାହାଯ୍ୟ କରନ୍ତୁ।",
+      "transliteration": "Muṁ śvās nei paruni, dayakari turanta sahajya karantu.",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T11:41:09.562414"
+    },
+    {
+      "english": "I fell, I need medical help.",
+      "odia": "ମୁଁ ପଡ଼ିଗଲି, ମୋତେ ଚିକିତ୍ସା ସାହାଯ୍ୟ ଦରକାର।",
+      "transliteration": "Muṁ padigali, mote chikitsa sahajya darkar.",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T11:41:09.562416"
     }
   ],
-  "last_updated": "2026-11-29T02:45:23.838471"
+  "last_updated": "2026-11-29T11:41:09.562418"
 }
