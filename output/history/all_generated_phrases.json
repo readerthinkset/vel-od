@@ -3128,7 +3128,28 @@
       "transliteration": "Prarambha ta dere chaliparibe ki",
       "category": "Music",
       "generated_at": "2026-11-30T03:03:36.249773"
+    },
+    {
+      "english": "It is chilly this morning, dress warm.",
+      "odia": "ଆଜି ସକାଳେ ଥଣ୍ଡା ଲାଗୁଛି, ଗରମ ପୋଷାକ ପିନ୍ଧନ୍ତୁ।",
+      "transliteration": "Aji sakale thanda laguchhi, garama poshaka pindhantu.",
+      "category": "Weather",
+      "generated_at": "2026-11-30T13:10:17.968474"
+    },
+    {
+      "english": "The sky looks clear, no rain signs.",
+      "odia": "ଆକାଶଟା ସ୍ପଷ୍ଟ ଲାଗୁଛି, ବର୍ଷାର ଲକ୍ଷଣ ନାହିଁ।",
+      "transliteration": "Akashata spasta laguchhi, barshara lakshana nahi.",
+      "category": "Weather",
+      "generated_at": "2026-11-30T13:10:17.968485"
+    },
+    {
+      "english": "Foggy morning, drive slowly, please.",
+      "odia": "କୁହୁଡ଼ିଆ ସକାଳ, ଦୟାକରି ଧୀରେ ଚଳାନ୍ତୁ।",
+      "transliteration": "Kuhudiya sakala, dayakari dhire chalantu.",
+      "category": "Weather",
+      "generated_at": "2026-11-30T13:10:17.968487"
     }
   ],
-  "last_updated": "2026-11-30T03:03:36.249775"
+  "last_updated": "2026-11-30T13:10:17.968489"
 }
