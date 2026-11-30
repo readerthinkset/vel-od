@@ -3107,7 +3107,28 @@
       "transliteration": "Sehi baigani salata dekh, kete sundara!",
       "category": "Colors",
       "generated_at": "2026-11-29T18:33:42.038418"
+    },
+    {
+      "english": "This beat is perfect for dancing.",
+      "odia": "ଏହି ବିଟ୍ ନାଚ ପାଇଁ ଦମଦାର।",
+      "transliteration": "Ehi bit nacha pain damdaar",
+      "category": "Music",
+      "generated_at": "2026-11-30T03:03:36.249757"
+    },
+    {
+      "english": "I feel calm when this plays.",
+      "odia": "ଏହା ବାଜିଲେ ମୋତେ ଶାନ୍ତ ଲାଗେ।",
+      "transliteration": "Eha bajile mote shaanta lage",
+      "category": "Music",
+      "generated_at": "2026-11-30T03:03:36.249772"
+    },
+    {
+      "english": "Can you play the intro slowly?",
+      "odia": "ପ୍ରାରମ୍ଭ ଟା ଦେରେ ଚାଳିପାରିବେ କି?",
+      "transliteration": "Prarambha ta dere chaliparibe ki",
+      "category": "Music",
+      "generated_at": "2026-11-30T03:03:36.249773"
     }
   ],
-  "last_updated": "2026-11-29T18:33:42.038420"
+  "last_updated": "2026-11-30T03:03:36.249775"
 }
