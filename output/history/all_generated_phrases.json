@@ -3191,7 +3191,28 @@
       "transliteration": "Bhala karichha, setaa prakarute bhaabanapurnna.",
       "category": "Kindness",
       "generated_at": "2026-12-01T10:19:20.393007"
+    },
+    {
+      "english": "Please sit here, it’s comfortable.",
+      "odia": "ଦୟାକରି ଏଠାରେ ବସନ୍ତୁ, ଆରାମଦାୟକ ଅଟେ।",
+      "transliteration": "Daya kari ethare basantu, aramadayaka ate.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T20:40:11.495714"
+    },
+    {
+      "english": "How was your day, really?",
+      "odia": "ତୁମ ଦିନଟା କିପରି ଗଲା, ସତକଥାରେ?",
+      "transliteration": "Tuma dinata kipari gala, satakathare?",
+      "category": "Joy",
+      "generated_at": "2026-12-01T20:40:11.495725"
+    },
+    {
+      "english": "Sorry, I didn’t understand you.",
+      "odia": "କ୍ଷମା କରିବେ, ମୁଁ ତୁମକୁ ବୁଝିପାରିଲିନି।",
+      "transliteration": "Khyama karibe, mu tumaaku bujhiparilini.",
+      "category": "Joy",
+      "generated_at": "2026-12-01T20:40:11.495727"
     }
   ],
-  "last_updated": "2026-12-01T10:19:20.393008"
+  "last_updated": "2026-12-01T20:40:11.495729"
 }
