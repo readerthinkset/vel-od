@@ -3275,7 +3275,28 @@
       "transliteration": "Sthira rhu, tumara prayasa mane achhi.",
       "category": "Perseverance",
       "generated_at": "2026-12-03T01:51:29.044898"
+    },
+    {
+      "english": "My phone is out of storage space, help.",
+      "odia": "ମୋ ଫୋନ୍‌ର ଷ୍ଟୋରେଜ୍‌ ସରିଗଲା, ଦୟାକରି ସାହାଯ୍ୟ କରନ୍ତୁ।",
+      "transliteration": "Mo fon-ra storage sarii gala, dayakari sahajya karantu.",
+      "category": "Technology",
+      "generated_at": "2026-12-03T12:22:42.392191"
+    },
+    {
+      "english": "How do I turn on Bluetooth here?",
+      "odia": "ଏଠାରେ ବ୍ଲୁଟୁଥ୍‌ କିପରି ଅନ୍ କରିବି?",
+      "transliteration": "Eithare bluetooth kipari an karibi?",
+      "category": "Technology",
+      "generated_at": "2026-12-03T12:22:42.392204"
+    },
+    {
+      "english": "What’s the password for this account?",
+      "odia": "ଏହି ଆକାଉଣ୍ଟର ପାସ୍‌ୱାର୍ଡ କେତେ?",
+      "transliteration": "Ehi account-ra password kete?",
+      "category": "Technology",
+      "generated_at": "2026-12-03T12:22:42.392206"
     }
   ],
-  "last_updated": "2026-12-03T01:51:29.044900"
+  "last_updated": "2026-12-03T12:22:42.392207"
 }
