@@ -3401,7 +3401,28 @@
       "transliteration": "Dayakari dam tag dekhaibe ki?",
       "category": "Shopping",
       "generated_at": "2026-12-05T03:14:09.141977"
+    },
+    {
+      "english": "Thanks for your help, I mean it.",
+      "odia": "ଆପଣଙ୍କ ସାହାଯ୍ୟ ପାଇଁ ଧନ୍ୟବାଦ, ମୁଁ ସତ୍ୟିକି କହୁଛି।",
+      "transliteration": "Apaṅkā sahāyya pāin dhanyabāda, mu̐ satyiki kahuchhi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T11:39:55.142748"
+    },
+    {
+      "english": "I really appreciate you showing up.",
+      "odia": "ଆପଣ ଆସିଥିବାରେ ମୁଁ ଖୁବ୍ କୃତଜ୍ଞ।",
+      "transliteration": "Āpana āsi thibāre mu̐ khub kr̥tajña.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T11:39:55.142760"
+    },
+    {
+      "english": "Thank you for being so supportive.",
+      "odia": "ଏତେ ସହାୟକ ହୋଇଥିବାରେ ଧନ୍ୟବାଦ।",
+      "transliteration": "Ete sahāyaka hoithibāre dhanyabāda.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T11:39:55.142762"
     }
   ],
-  "last_updated": "2026-12-05T03:14:09.141979"
+  "last_updated": "2026-12-05T11:39:55.142764"
 }
