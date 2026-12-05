@@ -3380,7 +3380,28 @@
       "transliteration": "Shabda-ku laksha kara, mana-ku shanta kara.",
       "category": "Mindfulness",
       "generated_at": "2026-12-04T18:47:13.527477"
+    },
+    {
+      "english": "Do you accept cards here, please?",
+      "odia": "ଆପଣମାନେ ଏଠାରେ କାର୍ଡ ନେଉଛନ୍ତି କି?",
+      "transliteration": "Apan man eithare card neuchhanti ki?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T03:14:09.141959"
+    },
+    {
+      "english": "I need this gift wrapped, please.",
+      "odia": "ଦୟାକରି ଏହାକୁ ଉପହାର ପ୍ୟାକ୍ କରିଦିଅନ୍ତୁ।",
+      "transliteration": "Dayakari ehaku upahara pack kari deuthantu.",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T03:14:09.141974"
+    },
+    {
+      "english": "Could I see the price tag?",
+      "odia": "ଦୟାକରି ଦାମ ଟ୍ୟାଗ୍ ଦେଖାଇବେ କି?",
+      "transliteration": "Dayakari dam tag dekhaibe ki?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T03:14:09.141977"
     }
   ],
-  "last_updated": "2026-12-04T18:47:13.527479"
+  "last_updated": "2026-12-05T03:14:09.141979"
 }
