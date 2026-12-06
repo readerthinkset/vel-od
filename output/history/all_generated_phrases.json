@@ -3464,7 +3464,28 @@
       "transliteration": "Mu ataki jae, au sabda kamijae.",
       "category": "Inner Peace",
       "generated_at": "2026-12-06T02:53:44.980457"
+    },
+    {
+      "english": "I have one small cup, please.",
+      "odia": "ମୋ ପାଖରେ ଗୋଟେ ଛୋଟ କପ ଅଛି, ଦୟାକରି।",
+      "transliteration": "Mo pakhare gote chhota kap achhi, dayakari",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T11:34:46.737423"
+    },
+    {
+      "english": "Can you give me two laddus?",
+      "odia": "ଆପଣ ମୋତେ ଦୁଇଟି ଲଡୁ ଦେବେ କି?",
+      "transliteration": "Apana mote duiti ladu debе ki",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T11:34:46.737438"
+    },
+    {
+      "english": "Please, I need three spoons.",
+      "odia": "ଦୟାକରି, ମୋତେ ତିନିଟି ଚମଚ ଦରକାର।",
+      "transliteration": "Dayakari, mote tiniti chamacha darkar",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T11:34:46.737440"
     }
   ],
-  "last_updated": "2026-12-06T02:53:44.980459"
+  "last_updated": "2026-12-06T11:34:46.737441"
 }
