@@ -3527,7 +3527,28 @@
       "transliteration": "Muṁ madhyāhna bhojana pare ei auṣadha nebi.",
       "category": "Health",
       "generated_at": "2026-12-07T02:58:03.226832"
+    },
+    {
+      "english": "Could you check this report for errors, please.",
+      "odia": "ଦୟାକରି ଏହି ରିପୋର୍ଟରେ ଭୁଲ ଦେଖିପାରିବେ କି?",
+      "transliteration": "Daya kari ei riporṭare bhul dekhiparibe ki?",
+      "category": "Work",
+      "generated_at": "2026-12-07T12:53:45.424851"
+    },
+    {
+      "english": "I’m heading to the office now.",
+      "odia": "ମୁଁ ଏବେ କାର୍ଯ୍ୟାଳୟକୁ ଯାଉଛି।",
+      "transliteration": "Muṁ ebe kāryālayaku jāuchhi.",
+      "category": "Work",
+      "generated_at": "2026-12-07T12:53:45.424865"
+    },
+    {
+      "english": "We need your feedback on this draft.",
+      "odia": "ଏହି ଖସଡା ଉପରେ ଆପଣଙ୍କର ପ୍ରତିକ୍ରିୟା ଦରକାର।",
+      "transliteration": "Ehi khasadā upare apanankara pratikriyā darkār.",
+      "category": "Work",
+      "generated_at": "2026-12-07T12:53:45.424867"
     }
   ],
-  "last_updated": "2026-12-07T02:58:03.226834"
+  "last_updated": "2026-12-07T12:53:45.424869"
 }
