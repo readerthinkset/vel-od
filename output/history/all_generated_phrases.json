@@ -3569,7 +3569,28 @@
       "transliteration": "Mũ seshare arama kili, eha sahajya kala.",
       "category": "Happiness",
       "generated_at": "2026-12-07T23:39:06.511143"
+    },
+    {
+      "english": "Can I get a glass of water, please?",
+      "odia": "ଦୟାକରି, ମୋତେ ଗୋଟେ ଗିଲାସ୍ ପାଣି ଦେବେ?",
+      "transliteration": "Daya kari, mote gotie gilas pani debe?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T07:22:14.327412"
+    },
+    {
+      "english": "Do you have plain rice today?",
+      "odia": "ଆଜି ସାଧା ଭାତ ଅଛି କି?",
+      "transliteration": "Aaji sadha bhata achhi ki?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T07:22:14.327426"
+    },
+    {
+      "english": "I’d like roti, with my meal.",
+      "odia": "ମୋ ଖାଦ୍ୟ ସହିତ ମୋତେ ରୋଟି ଦିଅନ୍ତୁ।",
+      "transliteration": "Mo khady sahita mote roti diontu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T07:22:14.327427"
     }
   ],
-  "last_updated": "2026-12-07T23:39:06.511145"
+  "last_updated": "2026-12-08T07:22:14.327429"
 }
