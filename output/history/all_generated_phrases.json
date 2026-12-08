@@ -3590,7 +3590,28 @@
       "transliteration": "Mo khady sahita mote roti diontu.",
       "category": "Restaurant",
       "generated_at": "2026-12-08T07:22:14.327427"
+    },
+    {
+      "english": "Hi, can you help me find this?",
+      "odia": "ହାଇ, ଏହା କେଉଁଠି ମିଳେ କହିବେ?",
+      "transliteration": "Hai, eha keunṭhi milē kahi bē?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T14:03:11.687823"
+    },
+    {
+      "english": "What time does the bus leave?",
+      "odia": "ବସ୍ କେତେ ରେ ଛାଡେ?",
+      "transliteration": "Bas kete re chāḍē?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T14:03:11.687834"
+    },
+    {
+      "english": "Does this bus stop near the station?",
+      "odia": "ଏହି ବସ୍ ଷ୍ଟେସନ୍ ପାଖେ ରୁକେ କି?",
+      "transliteration": "Ehi bas station pākhē rukē ki?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T14:03:11.687835"
     }
   ],
-  "last_updated": "2026-12-08T07:22:14.327429"
+  "last_updated": "2026-12-08T14:03:11.687837"
 }
