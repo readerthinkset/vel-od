@@ -3632,7 +3632,28 @@
       "transliteration": "Mu̐ hāta ṭāṇi, nūā lāguchhi",
       "category": "Daily Routine",
       "generated_at": "2026-12-08T21:49:22.303955"
+    },
+    {
+      "english": "How much is this plate of rice?",
+      "odia": "ଏହି ଭାତର ପ୍ଲେଟ୍‌ କେତେ ଦାମ?",
+      "transliteration": "Ehi bhatar plate kete dam?",
+      "category": "Food",
+      "generated_at": "2026-12-09T06:17:53.247238"
+    },
+    {
+      "english": "Please add a bit of sugar.",
+      "odia": "ଦୟାକରି ଅଳ୍ପ ଚିନି ଦିଅନ୍ତୁ।",
+      "transliteration": "Dayakari alpa chini diantu.",
+      "category": "Food",
+      "generated_at": "2026-12-09T06:17:53.247248"
+    },
+    {
+      "english": "Make it mild, please, for me.",
+      "odia": "ମୋ ପାଇଁ ମାଇଲ୍‌ କରି ଦେବେ, ଦୟାକରି।",
+      "transliteration": "Mo pain mile karibe, dayakari.",
+      "category": "Food",
+      "generated_at": "2026-12-09T06:17:53.247251"
     }
   ],
-  "last_updated": "2026-12-08T21:49:22.303956"
+  "last_updated": "2026-12-09T06:17:53.247253"
 }
