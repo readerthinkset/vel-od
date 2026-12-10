@@ -3695,7 +3695,28 @@
       "transliteration": "Ei sakāḷe pakṣīmāne jore gāuchhanti,",
       "category": "Nature",
       "generated_at": "2026-12-10T00:39:53.552361"
+    },
+    {
+      "english": "I need urgent medical help, now.",
+      "odia": "ମୋତେ ତୁରନ୍ତ ଚିକିତ୍ସା ଦରକାର।",
+      "transliteration": "Mote turanta chikitsa darkar.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:06:01.443322"
+    },
+    {
+      "english": "Please call emergency services for me.",
+      "odia": "ଦୟାକରି ମୋ ପାଇଁ ଜରୁରି ସେବାକୁ ଫୋନ କରନ୍ତୁ।",
+      "transliteration": "Dayakari mo paain jaruri sebaku phon karantu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:06:01.443333"
+    },
+    {
+      "english": "Someone is seriously hurt nearby, please.",
+      "odia": "ନିକଟରେ କେହି ଗୁରୁତର ଆହତ ଅଛନ୍ତି।",
+      "transliteration": "Nikatare kehi gurutara aahata achhanti.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T10:06:01.443335"
     }
   ],
-  "last_updated": "2026-12-10T00:39:53.552363"
+  "last_updated": "2026-12-10T10:06:01.443337"
 }
