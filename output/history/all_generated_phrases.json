@@ -3674,7 +3674,28 @@
       "transliteration": "Aji, mu̐ sahasa kari kahibi.",
       "category": "Purpose",
       "generated_at": "2026-12-09T16:08:30.543022"
+    },
+    {
+      "english": "The sun is warm on my face,",
+      "odia": "ମୋ ମୁହଁ ଉପରେ ସୂର୍ଯ୍ୟ ଗରମ ଲାଗୁଛି,",
+      "transliteration": "Mo mukha upare surjya garama laguchhi,",
+      "category": "Nature",
+      "generated_at": "2026-12-10T00:39:53.552343"
+    },
+    {
+      "english": "The wind smells like fresh wet soil,",
+      "odia": "ବାତାସରେ ତାଜା ଭିଜା ମାଟିର ଗନ୍ଧ ଅଛି,",
+      "transliteration": "Batāsare tāja bhijā māṭir gandha achhi,",
+      "category": "Nature",
+      "generated_at": "2026-12-10T00:39:53.552360"
+    },
+    {
+      "english": "Birds are singing loudly this morning,",
+      "odia": "ଏଇ ସକାଳେ ପକ୍ଷୀମାନେ ଜୋରେ ଗାଉଛନ୍ତି,",
+      "transliteration": "Ei sakāḷe pakṣīmāne jore gāuchhanti,",
+      "category": "Nature",
+      "generated_at": "2026-12-10T00:39:53.552361"
     }
   ],
-  "last_updated": "2026-12-09T16:08:30.543024"
+  "last_updated": "2026-12-10T00:39:53.552363"
 }
