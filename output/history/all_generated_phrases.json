@@ -3758,7 +3758,28 @@
       "transliteration": "Haluka gaṅguā barsa asuchhi.",
       "category": "Weather",
       "generated_at": "2026-12-11T03:06:12.302591"
+    },
+    {
+      "english": "I appreciate my parents, they raised me well.",
+      "odia": "ମୁଁ ମୋର ଅଭିଭାବକମାନଙ୍କୁ ଆଦର କରେ, ସେମାନେ ଭଲଭାବେ ପାଳିଛନ୍ତି।",
+      "transliteration": "Mu mora abhivabakamanku aadara kare, semane bhala bhabare paalichhanti.",
+      "category": "Relationships",
+      "generated_at": "2026-12-11T11:17:06.587611"
+    },
+    {
+      "english": "My brother helps me, whenever I need.",
+      "odia": "ମୋ ଭାଇ ମୋତେ ସାହାଯ୍ୟ କରେ, ଯେତେବେଳେ ଦରକାର।",
+      "transliteration": "Mo bhai mote sahajya kare, jete bele darkar.",
+      "category": "Relationships",
+      "generated_at": "2026-12-11T11:17:06.587625"
+    },
+    {
+      "english": "I’m grateful for my sister’s quick help.",
+      "odia": "ମୋ ଭଉଣୀର ତୁରନ୍ତ ସାହାଯ୍ୟ ପାଇଁ ମୁଁ କୃତଜ୍ଞ।",
+      "transliteration": "Mo bhouni ra tura n ta sahajya pain mu krutajn.",
+      "category": "Relationships",
+      "generated_at": "2026-12-11T11:17:06.587626"
     }
   ],
-  "last_updated": "2026-12-11T03:06:12.302593"
+  "last_updated": "2026-12-11T11:17:06.587628"
 }
