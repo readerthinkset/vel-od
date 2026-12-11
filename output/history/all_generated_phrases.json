@@ -3737,7 +3737,28 @@
       "transliteration": "Mu nijara upara bharasa kare, prati chayane.",
       "category": "Positive Life",
       "generated_at": "2026-12-10T17:53:56.279107"
+    },
+    {
+      "english": "Expect showers later, stay flexible.",
+      "odia": "ପରେ ଛିଟିଛିଟି ବର୍ଷା ହେବ, ଆପଣ ଯୋଗ୍ୟ ରୁହନ୍ତୁ।",
+      "transliteration": "Pore chhiti chhiti barsa heba, apana jogyā ruhantu.",
+      "category": "Weather",
+      "generated_at": "2026-12-11T03:06:12.302577"
+    },
+    {
+      "english": "The sun is out, go out.",
+      "odia": "ସୂର୍ଯ୍ୟ ଦେଖାଯାଉଛି, ବାହାରିଯାଆନ୍ତୁ।",
+      "transliteration": "Surjya dekha jauchhi, bahāri jauntu.",
+      "category": "Weather",
+      "generated_at": "2026-12-11T03:06:12.302590"
+    },
+    {
+      "english": "A light drizzle is moving in.",
+      "odia": "ହାଲୁକା ଗାଙ୍ଗୁଆ ବର୍ଷା ଆସୁଛି।",
+      "transliteration": "Haluka gaṅguā barsa asuchhi.",
+      "category": "Weather",
+      "generated_at": "2026-12-11T03:06:12.302591"
     }
   ],
-  "last_updated": "2026-12-10T17:53:56.279109"
+  "last_updated": "2026-12-11T03:06:12.302593"
 }
