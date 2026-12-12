@@ -3800,7 +3800,28 @@
       "transliteration": "Tumara prayasaku mu muhi abhinandana kare.",
       "category": "Kindness",
       "generated_at": "2026-12-11T19:11:18.763082"
+    },
+    {
+      "english": "I feel overwhelmed, everything at once.",
+      "odia": "ମୁଁ ଅତିଷ୍ଟ ଲାଗୁଛି, ସବୁ ଏକସାଥିରେ।",
+      "transliteration": "Muṁ atiṣṭa lāguchi, sabu ekāsathire",
+      "category": "Feelings",
+      "generated_at": "2026-12-12T03:04:19.715266"
+    },
+    {
+      "english": "I feel frustrated with this situation.",
+      "odia": "ମୁଁ ଏହି ପରିସ୍ଥିତିରେ ବିରକ୍ତ।",
+      "transliteration": "Muṁ ehi paristhitire birakta",
+      "category": "Feelings",
+      "generated_at": "2026-12-12T03:04:19.715279"
+    },
+    {
+      "english": "I feel hopeful about tomorrow.",
+      "odia": "ମୁଁ ଆସନ୍ତାକାଲିକୁ ଆଶା କରୁଛି।",
+      "transliteration": "Muṁ āsantākāli ku āśā karuchhi",
+      "category": "Feelings",
+      "generated_at": "2026-12-12T03:04:19.715281"
     }
   ],
-  "last_updated": "2026-12-11T19:11:18.763083"
+  "last_updated": "2026-12-12T03:04:19.715282"
 }
