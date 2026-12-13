@@ -3863,7 +3863,28 @@
       "transliteration": "Mora moja nirantara khasi jaouchhi",
       "category": "Clothes",
       "generated_at": "2026-12-12T17:53:15.553967"
+    },
+    {
+      "english": "Do you have the time, please?",
+      "odia": "ଆପଣଙ୍କ ପାଖରେ ସମୟ ଅଛି କି?",
+      "transliteration": "Apanka pakhare samaya achhi ki?",
+      "category": "Time",
+      "generated_at": "2026-12-13T01:51:42.705180"
+    },
+    {
+      "english": "I think it's about nine o'clock.",
+      "odia": "ମୋତେ ଲାଗୁଛି, ପ୍ରାୟ ନଅଟା ହେଉଛି।",
+      "transliteration": "Mote laguchhi, praaya nauṭā heuchhi.",
+      "category": "Time",
+      "generated_at": "2026-12-13T01:51:42.705192"
+    },
+    {
+      "english": "Is it close to noon now?",
+      "odia": "ଏବେ ନିକଟରେ ଦୁପୁର ହେଉଛି କି?",
+      "transliteration": "Ebe nikatare dupura heuchhi ki?",
+      "category": "Time",
+      "generated_at": "2026-12-13T01:51:42.705194"
     }
   ],
-  "last_updated": "2026-12-12T17:53:15.553969"
+  "last_updated": "2026-12-13T01:51:42.705195"
 }
