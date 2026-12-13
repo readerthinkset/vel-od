@@ -3905,7 +3905,28 @@
       "transliteration": "Bhay laagile madhya, mu thia hébi.",
       "category": "Courage",
       "generated_at": "2026-12-13T09:22:58.151870"
+    },
+    {
+      "english": "I’m ready, let’s start the match.",
+      "odia": "ମୁଁ ପ୍ରସ୍ତୁତ, ଆସ ମ୍ୟାଚ୍ ଆରମ୍ଭ କରିବା।",
+      "transliteration": "Muṁ prastuta, āsa māich āraṁbha karibā.",
+      "category": "Sports",
+      "generated_at": "2026-12-13T17:12:32.660021"
+    },
+    {
+      "english": "That was close, try again, please.",
+      "odia": "ଏହା ଖୁବ୍ ନିକଟ ଥିଲା, ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କର।",
+      "transliteration": "Eha khub nikata thilā, dayākarī puni chēṣṭā kara.",
+      "category": "Sports",
+      "generated_at": "2026-12-13T17:12:32.660036"
+    },
+    {
+      "english": "Great save, you kept it out.",
+      "odia": "ବହୁତ ଭଲ ସେଭ୍, ତୁମେ ବାହାରେ ରଖିଲ।",
+      "transliteration": "Bahut bhala sēv, tumē bāhāre rakhil.",
+      "category": "Sports",
+      "generated_at": "2026-12-13T17:12:32.660037"
     }
   ],
-  "last_updated": "2026-12-13T09:22:58.151872"
+  "last_updated": "2026-12-13T17:12:32.660039"
 }
