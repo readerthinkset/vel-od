@@ -3968,7 +3968,28 @@
       "transliteration": "Mu odiare not lekhe",
       "category": "Education",
       "generated_at": "2026-12-14T09:47:09.421902"
+    },
+    {
+      "english": "Mom, did you buy milk today?",
+      "odia": "ମା, ଆଜି ଦୁଧ ନେଇଛ କି?",
+      "transliteration": "Ma, aji dudh neiichha ki?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-14T18:47:43.455538"
+    },
+    {
+      "english": "Dad, can I use your car?",
+      "odia": "ବାପା, ମୁଁ ଆପଣଙ୍କ କାର୍ ନେଇପାରିବି କି?",
+      "transliteration": "Bapa, mu apananka kar neiparibi ki?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-14T18:47:43.455549"
+    },
+    {
+      "english": "I love my grandparents so much.",
+      "odia": "ମୁଁ ମୋ ଠାକୁରଦା-ଠାକୁରମାଙ୍କୁ ଖୁବ୍ ଭଲପାଏ।",
+      "transliteration": "Mu mo thakurda-thakurmanku khub bhalapae.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-14T18:47:43.455551"
     }
   ],
-  "last_updated": "2026-12-14T09:47:09.421903"
+  "last_updated": "2026-12-14T18:47:43.455553"
 }
