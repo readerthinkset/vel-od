@@ -4073,7 +4073,28 @@
       "transliteration": "Dekhunthu, mu ehaaku upayogī kichire parinata karuchhi.",
       "category": "Creativity",
       "generated_at": "2026-12-16T04:41:05.873181"
+    },
+    {
+      "english": "How much will I pay in total?",
+      "odia": "ମୋଟେ କେତେ ଦେବାକୁ ପଡ଼ିବ?",
+      "transliteration": "Mote kete debaku padiba?",
+      "category": "Finance",
+      "generated_at": "2026-12-16T09:41:26.528945"
+    },
+    {
+      "english": "Is this card payment going through?",
+      "odia": "ଏହି କାର୍ଡ ପେମେଣ୍ଟ ହେଉଛି କି?",
+      "transliteration": "Ehi kard pament heuchhi ki?",
+      "category": "Finance",
+      "generated_at": "2026-12-16T09:41:26.528957"
+    },
+    {
+      "english": "Can I pay my EMI early?",
+      "odia": "ମୁଁ ଆଗୁଆ EMI ଦେଇପାରିବି କି?",
+      "transliteration": "Mu aguaa EMI deiparibi ki?",
+      "category": "Finance",
+      "generated_at": "2026-12-16T09:41:26.528959"
     }
   ],
-  "last_updated": "2026-12-16T04:41:05.873183"
+  "last_updated": "2026-12-16T09:41:26.528961"
 }
