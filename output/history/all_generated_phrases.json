@@ -4178,7 +4178,28 @@
       "transliteration": "Dayakari ebe mo akhi dekhantu",
       "category": "Body Parts",
       "generated_at": "2026-12-17T09:26:10.808519"
+    },
+    {
+      "english": "Excuse me, where is the station?",
+      "odia": "ମାଫ କରନ୍ତୁ, ଷ୍ଟେସନ୍ କେଉଁଠି?",
+      "transliteration": "Maaf karantu, station keunthi?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-17T16:19:28.019612"
+    },
+    {
+      "english": "How much does this cost?",
+      "odia": "ଏହାର ଦାମ କେତେ?",
+      "transliteration": "Ehaara daam kete?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-17T16:19:28.019628"
+    },
+    {
+      "english": "I’ll be there in ten minutes.",
+      "odia": "ଦଶ ମିନିଟ୍‌ରେ ମୁଁ ଆସିବି।",
+      "transliteration": "Dasa minit re mu aasibI.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-17T16:19:28.019630"
     }
   ],
-  "last_updated": "2026-12-17T09:26:10.808521"
+  "last_updated": "2026-12-17T16:19:28.019632"
 }
