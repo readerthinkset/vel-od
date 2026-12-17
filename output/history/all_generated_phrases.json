@@ -4157,7 +4157,28 @@
       "transliteration": "Chal, ame apekhya kariba, bus asiba.",
       "category": "Patience",
       "generated_at": "2026-12-17T01:59:18.135191"
+    },
+    {
+      "english": "My ears are ringing, I’m worried.",
+      "odia": "ମୋ କାନରେ ଘଣ୍ଟି ବାଜୁଛି, ମୁଁ ଚିନ୍ତିତ।",
+      "transliteration": "Mo kanare ghantini bajuchhi, mu chintit",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T09:26:10.808502"
+    },
+    {
+      "english": "I can’t stop scratching my scalp.",
+      "odia": "ମୋ ମୁଣ୍ଡ ଚୁଳି ଖୁବ କାଟିବାକୁ ମନ ହେଉଛି।",
+      "transliteration": "Mo munda chuli khub katti baku man heuchhi",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T09:26:10.808517"
+    },
+    {
+      "english": "Please look at my eyes, now.",
+      "odia": "ଦୟାକରି ଏବେ ମୋ ଆଖି ଦେଖନ୍ତୁ।",
+      "transliteration": "Dayakari ebe mo akhi dekhantu",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T09:26:10.808519"
     }
   ],
-  "last_updated": "2026-12-17T01:59:18.135193"
+  "last_updated": "2026-12-17T09:26:10.808521"
 }
