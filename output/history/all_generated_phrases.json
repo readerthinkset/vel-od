@@ -4199,7 +4199,28 @@
       "transliteration": "Dasa minit re mu aasibI.",
       "category": "Common Expressions",
       "generated_at": "2026-12-17T16:19:28.019630"
+    },
+    {
+      "english": "I have a mild fever today, please.",
+      "odia": "ଆଜି ମୋର ସାମାନ୍ୟ ଜ୍ୱର ଅଛି, ଦୟାକରି।",
+      "transliteration": "Aji mora samanya jwar achhi, dayakari.",
+      "category": "Health",
+      "generated_at": "2026-12-18T01:07:00.360579"
+    },
+    {
+      "english": "Can you bring me some ORS water?",
+      "odia": "ଦୟାକରି ମୋତେ କିଛି ORS ପାଣି ଆଣିପାରିବେ କି?",
+      "transliteration": "Dayakari mote kichhi ORS pani aniparibe ki?",
+      "category": "Health",
+      "generated_at": "2026-12-18T01:07:00.360591"
+    },
+    {
+      "english": "I’m coughing a lot, it hurts.",
+      "odia": "ମୁଁ ବହୁତ କାଶୁଛି, ଯନ୍ତ୍ରଣା ହେଉଛି।",
+      "transliteration": "Mun bahuta kashuchhi, jantana heuchhi.",
+      "category": "Health",
+      "generated_at": "2026-12-18T01:07:00.360595"
     }
   ],
-  "last_updated": "2026-12-17T16:19:28.019632"
+  "last_updated": "2026-12-18T01:07:00.360596"
 }
