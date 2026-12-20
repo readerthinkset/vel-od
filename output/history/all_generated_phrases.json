@@ -4325,7 +4325,28 @@
       "transliteration": "Aaji alpa agragati, bhabisyata nischayatā gadhe.",
       "category": "Perseverance",
       "generated_at": "2026-12-19T15:24:11.930689"
+    },
+    {
+      "english": "I have two mangoes, today.",
+      "odia": "ମୋ ପାଖରେ ଆଜି ଦୁଇଟି ଆମ୍ବ ଅଛି।",
+      "transliteration": "Mo paakhare aaji duiṭi amba achhi",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T00:17:42.200898"
+    },
+    {
+      "english": "Please give me three bananas.",
+      "odia": "ଦୟାକରି ମୋତେ ତିନିଟି କଦଳି ଦିଅନ୍ତୁ।",
+      "transliteration": "Daya kari mote tieniṭi kadalī diantu",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T00:17:42.200910"
+    },
+    {
+      "english": "I need four plates for guests.",
+      "odia": "ମୋତେ ଅତିଥିମାନଙ୍କ ପାଇଁ ଚାରିଟି ପ୍ଲେଟ୍ ଦରକାର।",
+      "transliteration": "Mote atithi mānanka paain chaariji pleṭ darkar",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T00:17:42.200911"
     }
   ],
-  "last_updated": "2026-12-19T15:24:11.930691"
+  "last_updated": "2026-12-20T00:17:42.200913"
 }
