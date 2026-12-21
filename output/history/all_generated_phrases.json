@@ -4409,7 +4409,28 @@
       "transliteration": "Aji rati pain mote ghara buk karibaku chahīnchi",
       "category": "Travel",
       "generated_at": "2026-12-21T00:51:58.829013"
+    },
+    {
+      "english": "It’s getting windy, watch your umbrella.",
+      "odia": "ବହୁତ ପବନ ହେଉଛି, ଛତା ଧରନ୍ତୁ।",
+      "transliteration": "Bahooat paban heuchhi, chhata dharantu.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T10:16:15.581868"
+    },
+    {
+      "english": "The heat is strong, drink water.",
+      "odia": "ଏତେ ଗରମ ଲାଗୁଛି, ପାଣି ପିଅ।",
+      "transliteration": "Ete garam laaguchhi, pani pio.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T10:16:15.581881"
+    },
+    {
+      "english": "Morning mist is fading, you’re okay.",
+      "odia": "ସକାଳର କୁହୁଡ଼ି ହ୍ରାସୁଛି, ଚିନ୍ତା ନାହିଁ।",
+      "transliteration": "Sakalara kuhuddi hrāsuchhi, chinta nahin.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T10:16:15.581882"
     }
   ],
-  "last_updated": "2026-12-21T00:51:58.829014"
+  "last_updated": "2026-12-21T10:16:15.581884"
 }
