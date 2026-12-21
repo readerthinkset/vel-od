@@ -4430,7 +4430,28 @@
       "transliteration": "Sakalara kuhuddi hrāsuchhi, chinta nahin.",
       "category": "Weather",
       "generated_at": "2026-12-21T10:16:15.581882"
+    },
+    {
+      "english": "Go ahead, then take the left.",
+      "odia": "ଆଗକୁ ଯାଆନ୍ତୁ, ତାପରେ ବାମକୁ ନିଅନ୍ତୁ।",
+      "transliteration": "Aagaku jaaanti, ta pare baamaku neentoo.",
+      "category": "Directions",
+      "generated_at": "2026-12-21T19:42:55.832985"
+    },
+    {
+      "english": "Turn left here, carefully.",
+      "odia": "ଏଠାରେ ବାମକୁ ଘୁଞ୍ଚନ୍ତୁ, ଧ୍ୟାନରେ।",
+      "transliteration": "Ethare baamaku ghoonchantoo, dhyaanare.",
+      "category": "Directions",
+      "generated_at": "2026-12-21T19:42:55.833000"
+    },
+    {
+      "english": "Take the next right, please.",
+      "odia": "ଦୟାକରି ପରବର୍ତ୍ତୀ ଡାହାଣକୁ ନିଅନ୍ତୁ।",
+      "transliteration": "Daya kari parabartti daahaaṇaku neentoo.",
+      "category": "Directions",
+      "generated_at": "2026-12-21T19:42:55.833001"
     }
   ],
-  "last_updated": "2026-12-21T10:16:15.581884"
+  "last_updated": "2026-12-21T19:42:55.833003"
 }
