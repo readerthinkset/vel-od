@@ -4388,7 +4388,28 @@
       "transliteration": "Tumara ei kāmāṭā bahuta bhābuka.",
       "category": "Kindness",
       "generated_at": "2026-12-20T15:35:49.473346"
+    },
+    {
+      "english": "Can you show me the map, please?",
+      "odia": "ଦୟାକରି ଆପଣ ମୋତେ ମାନଚିତ୍ର ଦେଖାଇପାରିବେ?",
+      "transliteration": "Daya kari apana mote manachitra dekhaiparibe?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T00:51:58.828998"
+    },
+    {
+      "english": "Where is the ticket counter, exactly?",
+      "odia": "ଟିକେଟ କାଉଣ୍ଟର୍ କେଉଁଠି, ଠିକ୍ କହିବେ?",
+      "transliteration": "Ticket counter keunṭhi, ṭhik kahībe?",
+      "category": "Travel",
+      "generated_at": "2026-12-21T00:51:58.829012"
+    },
+    {
+      "english": "I’d like to book a room tonight.",
+      "odia": "ଆଜି ରାତି ପାଇଁ ମୋତେ ଘର ବୁକ୍ କରିବାକୁ ଚାହିଁଛି।",
+      "transliteration": "Aji rati pain mote ghara buk karibaku chahīnchi",
+      "category": "Travel",
+      "generated_at": "2026-12-21T00:51:58.829013"
     }
   ],
-  "last_updated": "2026-12-20T15:35:49.473348"
+  "last_updated": "2026-12-21T00:51:58.829014"
 }
