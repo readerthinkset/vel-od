@@ -4472,7 +4472,28 @@
       "transliteration": "Ehi hatasha mo bhabisyataku badalaiba nahīn.",
       "category": "Hope",
       "generated_at": "2026-12-22T02:58:23.801624"
+    },
+    {
+      "english": "May I have a little more dal?",
+      "odia": "ମୁଁ ଅଳ୍ପ ଆଉ ଡାଲ୍ ପାଇବି କି?",
+      "transliteration": "Mũ alpa aau dal pai be ki?",
+      "category": "Food",
+      "generated_at": "2026-12-22T09:57:59.200979"
+    },
+    {
+      "english": "This is too salty, please taste.",
+      "odia": "ଏହା ଖୁବ ଲୁଣିଆ, ଦୟାକରି ଚାଖନ୍ତୁ।",
+      "transliteration": "Ehā khub luṇiā, dayākari cākhantu.",
+      "category": "Food",
+      "generated_at": "2026-12-22T09:57:59.200990"
+    },
+    {
+      "english": "Could we get less oil in it?",
+      "odia": "ଏଥିରେ ଅଳ୍ପ ତେଲ ଦିଅନ୍ତୁ ଚାଲିବ?",
+      "transliteration": "Ethire alpa tela di'ant u cāli ba?",
+      "category": "Food",
+      "generated_at": "2026-12-22T09:57:59.200992"
     }
   ],
-  "last_updated": "2026-12-22T02:58:23.801626"
+  "last_updated": "2026-12-22T09:57:59.200993"
 }
