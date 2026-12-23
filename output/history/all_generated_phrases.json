@@ -4514,7 +4514,28 @@
       "transliteration": "Aji, mu gotiē upakārī kothāre dhyāna deē.",
       "category": "Positive Life",
       "generated_at": "2026-12-22T17:50:23.921599"
+    },
+    {
+      "english": "I’m craving something light for lunch.",
+      "odia": "ମୋତେ ହଲକା ଲଞ୍ଚ ଖାଇବାକୁ ଇଛା ଲାଗୁଛି।",
+      "transliteration": "Mote halkā lunch khāibāku icchā lāguchi",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T01:53:03.015060"
+    },
+    {
+      "english": "How long will the food take?",
+      "odia": "ଖାଦ୍ୟ ଆସିବାକୁ କେତେ ସମୟ ଲାଗିବ?",
+      "transliteration": "Khādy āsibāku kete samaya lāgiba",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T01:53:03.015074"
+    },
+    {
+      "english": "Do you have chicken biryani available?",
+      "odia": "ଚିକେନ ବିରିୟାନି ଅଛି କି?",
+      "transliteration": "Chiken biriyāni achhi ki",
+      "category": "Restaurant",
+      "generated_at": "2026-12-23T01:53:03.015076"
     }
   ],
-  "last_updated": "2026-12-22T17:50:23.921601"
+  "last_updated": "2026-12-23T01:53:03.015077"
 }
