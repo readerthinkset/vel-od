@@ -4535,7 +4535,28 @@
       "transliteration": "Chiken biriyāni achhi ki",
       "category": "Restaurant",
       "generated_at": "2026-12-23T01:53:03.015076"
+    },
+    {
+      "english": "I’m okay, just a bit restless, today.",
+      "odia": "ମୁଁ ଠିକ୍‌ ଅଛି, ଆଜି କିଛି ଅଶାନ୍ତ ଲାଗୁଛି।",
+      "transliteration": "Mu thik achhi, aji kichhi asanta laguchhi.",
+      "category": "Feelings",
+      "generated_at": "2026-12-23T09:43:28.340152"
+    },
+    {
+      "english": "I feel tense, like I can’t relax.",
+      "odia": "ମୋତେ ଟେନ୍ସ ଲାଗୁଛି, ମୁଁ ଆରାମ ପାଇପାରୁନି।",
+      "transliteration": "Mote tensa laguchhi, mu araam paiparuni.",
+      "category": "Feelings",
+      "generated_at": "2026-12-23T09:43:28.340167"
+    },
+    {
+      "english": "I feel relieved, the problem is solved.",
+      "odia": "ମୁଁ ଆଶ୍ୱସ୍ତ, ସମସ୍ୟାଟା ହେଲା ସମାଧାନ।",
+      "transliteration": "Mu ashwastha, samasyata hela samadhana.",
+      "category": "Feelings",
+      "generated_at": "2026-12-23T09:43:28.340168"
     }
   ],
-  "last_updated": "2026-12-23T01:53:03.015077"
+  "last_updated": "2026-12-23T09:43:28.340170"
 }
