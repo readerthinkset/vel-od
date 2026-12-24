@@ -4598,7 +4598,28 @@
       "transliteration": "Mote eha upahara pain darkar.",
       "category": "Shopping",
       "generated_at": "2026-12-24T02:04:13.159718"
+    },
+    {
+      "english": "Could you tell me the hour, please?",
+      "odia": "ଦୟାକରି ଘଣ୍ଟା କହିବେ କି?",
+      "transliteration": "Daya kari ghanta kahi be ki?",
+      "category": "Time",
+      "generated_at": "2026-12-24T09:59:00.984405"
+    },
+    {
+      "english": "I need to know what time it is.",
+      "odia": "ଏବେ କେତେ ବେଳ ହେଲା, ମୋତେ ଜଣା ଦରକାର।",
+      "transliteration": "Ebe kete bela hela, mote jana darkar.",
+      "category": "Time",
+      "generated_at": "2026-12-24T09:59:00.984423"
+    },
+    {
+      "english": "Is it still early this morning?",
+      "odia": "ଆଜି ସକାଳେ ଏଠାରେ ଏବେ ଆଗରୁ ଅଛି କି?",
+      "transliteration": "Aji sakale ehara ebe agaru achhi ki?",
+      "category": "Time",
+      "generated_at": "2026-12-24T09:59:00.984424"
     }
   ],
-  "last_updated": "2026-12-24T02:04:13.159720"
+  "last_updated": "2026-12-24T09:59:00.984426"
 }
