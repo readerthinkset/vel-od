@@ -4619,7 +4619,28 @@
       "transliteration": "Aji sakale ehara ebe agaru achhi ki?",
       "category": "Time",
       "generated_at": "2026-12-24T09:59:00.984424"
+    },
+    {
+      "english": "Thank you so much for your help.",
+      "odia": "ଆପଣଙ୍କ ସହାୟତା ପାଇଁ ଅଧିକ ଧନ୍ୟବାଦ।",
+      "transliteration": "Āpankara sahāyātā pāin adhika dhanyabāda",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-24T17:05:19.572455"
+    },
+    {
+      "english": "Excuse me, where is the bank?",
+      "odia": "କ୍ଷମା କରିବେ, ବ୍ୟାଙ୍କ କେଉଁଠି?",
+      "transliteration": "Kshyama karibe, byāṅka keunṭhi?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-24T17:05:19.572470"
+    },
+    {
+      "english": "Is this seat taken, by any chance?",
+      "odia": "ଏହି ସିଟ୍ ଖାଲି ଅଛି କି?",
+      "transliteration": "Ehi siṭ khāli achhi ki?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-24T17:05:19.572472"
     }
   ],
-  "last_updated": "2026-12-24T09:59:00.984426"
+  "last_updated": "2026-12-24T17:05:19.572473"
 }
