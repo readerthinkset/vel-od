@@ -4577,7 +4577,28 @@
       "transliteration": "Tumara chhuti hasikhusire bhari jaau.",
       "category": "Holidays",
       "generated_at": "2026-12-23T17:05:21.299429"
+    },
+    {
+      "english": "I’m just browsing, thanks.",
+      "odia": "ମୁଁ କେବଳ ଦେଖୁଛି, ଧନ୍ୟବାଦ।",
+      "transliteration": "Mu kebala dekhuchi, dhanyabad.",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T02:04:13.159706"
+    },
+    {
+      "english": "Do you have any offers today?",
+      "odia": "ଆଜି କିଛି ଅଫର ଅଛି କି?",
+      "transliteration": "Aaji kichhi offer achhi ki?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T02:04:13.159716"
+    },
+    {
+      "english": "I need this for a gift.",
+      "odia": "ମୋତେ ଏହା ଉପହାର ପାଇଁ ଦରକାର।",
+      "transliteration": "Mote eha upahara pain darkar.",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T02:04:13.159718"
     }
   ],
-  "last_updated": "2026-12-23T17:05:21.299431"
+  "last_updated": "2026-12-24T02:04:13.159720"
 }
