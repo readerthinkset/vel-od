@@ -4661,7 +4661,28 @@
       "transliteration": "Bol upare chakṣu rakh.",
       "category": "Sports",
       "generated_at": "2026-12-25T02:00:20.335017"
+    },
+    {
+      "english": "I’m joining the call in a minute.",
+      "odia": "ମୁଁ ଏକ ମିନିଟ୍‌ରେ କଲ୍‌ରେ ଯୋଗ ଦେଉଛି।",
+      "transliteration": "Mū̃ ek minaṭ’re kol’re joga deuchhi",
+      "category": "Work",
+      "generated_at": "2026-12-25T10:01:20.241812"
+    },
+    {
+      "english": "I’ve sent the updated document already.",
+      "odia": "ମୁଁ ଅଦ୍ୟତିତ ଡକ୍ୟୁମେଣ୍ଟ୍‌ଟି ପଠାଇ ସାରିଛି।",
+      "transliteration": "Mū̃ adhyatīta ḍokyumeṇṭ’ṭi paṭhāi sārichi",
+      "category": "Work",
+      "generated_at": "2026-12-25T10:01:20.241823"
+    },
+    {
+      "english": "Let’s review the agenda quickly, please.",
+      "odia": "ଆସନ୍ତୁ, ଦୟାକରି ଏଜେଣ୍ଡାଟି ଶୀଘ୍ର ଦେଖିବା।",
+      "transliteration": "Āsantu, dayākari ejeṇḍāṭi śīghra dekhiba",
+      "category": "Work",
+      "generated_at": "2026-12-25T10:01:20.241825"
     }
   ],
-  "last_updated": "2026-12-25T02:00:20.335019"
+  "last_updated": "2026-12-25T10:01:20.241827"
 }
