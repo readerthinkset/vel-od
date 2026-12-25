@@ -4640,7 +4640,28 @@
       "transliteration": "Ehi siṭ khāli achhi ki?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-24T17:05:19.572472"
+    },
+    {
+      "english": "What time is the practice today?",
+      "odia": "ଆଜି ଅଭ୍ୟାସ କେତେଟା?",
+      "transliteration": "Aji abhyasa keteṭā?",
+      "category": "Sports",
+      "generated_at": "2026-12-25T02:00:20.334998"
+    },
+    {
+      "english": "I missed the goal, sorry.",
+      "odia": "ମୁଁ ଗୋଲ ହେଲିନି, ଦୁଃଖିତ।",
+      "transliteration": "Muṁ gol helini, duḥkhita.",
+      "category": "Sports",
+      "generated_at": "2026-12-25T02:00:20.335016"
+    },
+    {
+      "english": "Keep your eyes on the ball.",
+      "odia": "ବଲ୍‌ ଉପରେ ଚକ୍ଷୁ ରଖ।",
+      "transliteration": "Bol upare chakṣu rakh.",
+      "category": "Sports",
+      "generated_at": "2026-12-25T02:00:20.335017"
     }
   ],
-  "last_updated": "2026-12-24T17:05:19.572473"
+  "last_updated": "2026-12-25T02:00:20.335019"
 }
