@@ -4703,7 +4703,28 @@
       "transliteration": "Sahayata maaga, tume eka nuhā.",
       "category": "Inspiration",
       "generated_at": "2026-12-25T17:07:22.744388"
+    },
+    {
+      "english": "Is this shirt in size M?",
+      "odia": "ଏହି ସାର୍ଟଟା ଆକାର M ରେ ଅଛି ତ?",
+      "transliteration": "Ehi sartata akar M re achhi ta?",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T01:56:40.751578"
+    },
+    {
+      "english": "Where can I find a belt?",
+      "odia": "ବେଲ୍ଟ କେଉଁଠି ପାଇବି?",
+      "transliteration": "Belt keunṭhi paibi?",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T01:56:40.751601"
+    },
+    {
+      "english": "Please show me different color options.",
+      "odia": "ଦୟାକରି ଅନ୍ୟ ରଙ୍ଗର ବିକଳ୍ପ ଦେଖାନ୍ତୁ।",
+      "transliteration": "Dayakari anya ranga ra bikalpa dekhaantu.",
+      "category": "Clothes",
+      "generated_at": "2026-12-26T01:56:40.751603"
     }
   ],
-  "last_updated": "2026-12-25T17:07:22.744391"
+  "last_updated": "2026-12-26T01:56:40.751605"
 }
