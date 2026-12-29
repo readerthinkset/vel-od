@@ -4892,7 +4892,28 @@
       "transliteration": "Tuma kathora parishrama nije katha kahibа",
       "category": "Success",
       "generated_at": "2026-12-28T20:39:46.807850"
+    },
+    {
+      "english": "Please, give me one more dosa.",
+      "odia": "ଦୟାକରି, ମୋତେ ଆଉ ଗୋଟିଏ ଦୋସା ଦିଅନ୍ତୁ।",
+      "transliteration": "Daya kari, mote aau gotiye dosa diantu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T04:05:51.991985"
+    },
+    {
+      "english": "Can I get two bottles of water?",
+      "odia": "ଦୁଇ ବୋତଲ ପାଣି ମିଳିବ କି?",
+      "transliteration": "Dui botol pani miliba ki?",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T04:05:51.991995"
+    },
+    {
+      "english": "I need three chairs for the meeting.",
+      "odia": "ସଭା ପାଇଁ ମୋତେ ତିନୋଟି କୁର୍ସି ଦରକାର।",
+      "transliteration": "Sabhā pain mote tinoti kursi darkar.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T04:05:51.991997"
     }
   ],
-  "last_updated": "2026-12-28T20:39:46.807851"
+  "last_updated": "2026-12-29T04:05:51.991999"
 }
