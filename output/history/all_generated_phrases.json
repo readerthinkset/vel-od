@@ -4913,7 +4913,28 @@
       "transliteration": "Sabhā pain mote tinoti kursi darkar.",
       "category": "Numbers",
       "generated_at": "2026-12-29T04:05:51.991997"
+    },
+    {
+      "english": "My nose feels blocked right now.",
+      "odia": "ମୋ ନାକ ଏବେ ଅଟକିଯାଉଛି।",
+      "transliteration": "Mo naak ebe ataki jaauchhi.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-29T10:38:05.530799"
+    },
+    {
+      "english": "It hurts when I open my mouth.",
+      "odia": "ମୁଁ ପାଟି ଖୋଲିଲେ ଯନ୍ତ୍ରଣା ହୁଏ।",
+      "transliteration": "Mu paati kholile yantrana hue.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-29T10:38:05.530815"
+    },
+    {
+      "english": "My tongue feels sore today.",
+      "odia": "ଆଜି ମୋ ଜିଭ ଯନ୍ତ୍ରଣା କରୁଛି।",
+      "transliteration": "Aaji mo jiba yantrana karuchhi.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-29T10:38:05.530816"
     }
   ],
-  "last_updated": "2026-12-29T04:05:51.991999"
+  "last_updated": "2026-12-29T10:38:05.530818"
 }
