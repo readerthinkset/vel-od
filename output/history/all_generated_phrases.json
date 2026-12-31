@@ -5039,7 +5039,28 @@
       "transliteration": "Aansu pare madhya, mu asha baachhuchhi.",
       "category": "Hope",
       "generated_at": "2026-12-31T02:03:24.611673"
+    },
+    {
+      "english": "How do I enable mobile data, please?",
+      "odia": "ମୋବାଇଲ ଡାଟା କିପରି ଅନ କରିବି, ଦୟାକରି?",
+      "transliteration": "Mobail data kipari on karibi, dayakari?",
+      "category": "Technology",
+      "generated_at": "2026-12-31T10:25:08.977843"
+    },
+    {
+      "english": "Where is the charging cable, please?",
+      "odia": "ଚାର୍ଜିଙ୍ଗ କେବଲ୍ କେଉଁଠି ଅଛି, ଦୟାକରି?",
+      "transliteration": "Charging kebal keunṭhi achhi, dayakari?",
+      "category": "Technology",
+      "generated_at": "2026-12-31T10:25:08.977857"
+    },
+    {
+      "english": "My screen brightness keeps changing, stop it.",
+      "odia": "ମୋ ସ୍କ୍ରିନ୍ ବ୍ରାଇଟନେସ୍ ନିରନ୍ତର ବଦଳୁଛି, ବନ୍ଦ କରନ୍ତୁ।",
+      "transliteration": "Mo screen brightness nirantara badaluchhi, band karantu.",
+      "category": "Technology",
+      "generated_at": "2026-12-31T10:25:08.977859"
     }
   ],
-  "last_updated": "2026-12-31T02:03:24.611675"
+  "last_updated": "2026-12-31T10:25:08.977860"
 }
