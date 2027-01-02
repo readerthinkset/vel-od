@@ -5186,7 +5186,28 @@
       "transliteration": "Aakashara sima dekhantu, paribartan heuchhi.",
       "category": "Weather",
       "generated_at": "2027-01-02T10:01:42.272814"
+    },
+    {
+      "english": "Walk straight until you see the temple.",
+      "odia": "ମନ୍ଦିର ଦେଖିବା ପର୍ଯ୍ୟନ୍ତ ସିଧା ଯାଅ।",
+      "transliteration": "Mandiरा dekhivā parjanta sidhā yāo",
+      "category": "Directions",
+      "generated_at": "2027-01-02T16:48:39.068774"
+    },
+    {
+      "english": "Take the road on your left, okay?",
+      "odia": "ତୁମ ଡାହାଣ ରାସ୍ତା ନୁହେଁ, ବାମ ରାସ୍ତା ନିଅ।",
+      "transliteration": "Tum daraṇā rāsṭā nuhen, bāma rāsṭā nioa",
+      "category": "Directions",
+      "generated_at": "2027-01-02T16:48:39.068790"
+    },
+    {
+      "english": "At the signal, turn left quickly.",
+      "odia": "ସିଗ୍ନାଲ୍‌ରେ, ଶୀଘ୍ର ବାମକୁ ଘୁଞ୍ଚ।",
+      "transliteration": "Signal're, shighra bāmaku ghuncha",
+      "category": "Directions",
+      "generated_at": "2027-01-02T16:48:39.068791"
     }
   ],
-  "last_updated": "2027-01-02T10:01:42.272816"
+  "last_updated": "2027-01-02T16:48:39.068793"
 }
