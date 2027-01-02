@@ -5165,7 +5165,28 @@
       "transliteration": "Aajir prayasa, asantakali- ra santwana gade",
       "category": "Wisdom",
       "generated_at": "2027-01-02T02:20:59.534189"
+    },
+    {
+      "english": "The weather feels warm and humid today.",
+      "odia": "ଆଜି ପାଗଟା ଗରମ ଓ ଆର୍ଦ୍ର ଲାଗୁଛି।",
+      "transliteration": "Aji pagata garama o ardra laguchhi.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T10:01:42.272800"
+    },
+    {
+      "english": "It might thunder soon, stay indoors.",
+      "odia": "ଶୀଘ୍ର ଗର୍ଜନ ହେଇପାରେ, ଭିତରେ ରୁହନ୍ତୁ।",
+      "transliteration": "Shighra garjana heipare, bhitare ruhantu.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T10:01:42.272812"
+    },
+    {
+      "english": "Look at the horizon, it’s changing.",
+      "odia": "ଆକାଶର ସୀମା ଦେଖନ୍ତୁ, ପରିବର୍ତ୍ତନ ହେଉଛି।",
+      "transliteration": "Aakashara sima dekhantu, paribartan heuchhi.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T10:01:42.272814"
     }
   ],
-  "last_updated": "2027-01-02T02:20:59.534190"
+  "last_updated": "2027-01-02T10:01:42.272816"
 }
